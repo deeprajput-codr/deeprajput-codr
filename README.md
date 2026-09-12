@@ -1,72 +1,109 @@
-# 💫 Hi 👋, I'm Deepanshu Rajput
-<h2 align="center"> 💬 About me 👁️‍🗨️ </h2>
+<div align="center">
 
-<!-- <img align="left" src="https://raw.githubusercontent.com/keta1/keta1/main/pic/00.webp" width="120px"/>  -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Deepanshu%20Rajput&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
 
-```csharp
-My Profile
--------------------------------
-Name: Deepanshu Rajput.
-WhoamI: College Student .
-Gender: Male.
-Location: India.
-Hobbies: Gaming, and create game.
-Languages: JavaScript, Css, Html, JAVA.
-Learning: Computer Science.
-Telegram: @Dreep13.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;CS+Student;Building+CrimeNet-AI+%26+MediFlow-AI;Turning+Ideas+Into+Code" alt="Typing SVG" />
+</a>
+
+<br/>
+
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black&labelColor=black)
+
+<img src="https://komarev.com/ghpvc/?username=deeprajput-codr&color=7dd3fc&style=flat-square&label=Profile+Views" />
+<img src="https://img.shields.io/github/followers/deeprajput-codr?label=Followers&style=flat-square&color=7dd3fc" />
+
+</div>
+
+<br/>
+
+## 🧑‍💻 Who I Am
+
+```typescript
+const deepanshuRajput = {
+  title: "Full Stack Developer | CS Student",
+  stack: ["JavaScript", "Java", "Python", "HTML", "CSS"],
+  launchedProjects: ["crimenet-ai", "mediflow-ai"],
+  certifications: [],
+  status: "Learning, building, and shipping projects",
+  openTo: "Full Stack Developer roles / Internships / Collaborations",
+};
 ```
-<br>
 
+<br/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/13_dreep) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:codeindeepc@gmail.com) 
+## 🚀 Featured Projects
 
-# 💻 Tech Stack:<br> </br>
-<h2 align="center"><b>⚒️ Languages-Frameworks-Tools 🛠️</b></h2>
+### 🔹 CrimeNet-AI
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" 
-alt="JavaScript" width="60" height="60" /> </a>
-<a href="https://www.css3.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="60" height="60"/> </a> 
-<a href="https://www.html.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="60" height="60"/> </a> 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=deeprajput-codr&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=deeprajput-codr&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=deeprajput-codr&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<em>AI-powered platform for analyzing and visualizing crime-related data.</em> <sub>(description inferred — update with the real one)</sub>
 
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=deeprajput-codr&repo=crimenet-ai&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
 
-<!-- Snake Game Repo View -->
+| Layer | Technology |
+|---|---|
+| Language | JavaScript |
+| Frontend | HTML, CSS, JavaScript |
+| Hosting | Vercel |
+
+🔗 [Live](https://crimenet-ai-black.vercel.app/) &nbsp;•&nbsp; 💻 [Code](https://github.com/deeprajput-codr/crimenet-ai)
+
+<br/>
+
+### 🔹 MediFlow-AI
+
+<em>AI-assisted platform for streamlining healthcare/medical workflows.</em> <sub>(description inferred — update with the real one)</sub>
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=deeprajput-codr&repo=mediflow-ai&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
+
+| Layer | Technology |
+|---|---|
+| Language | Python, JavaScript |
+| Frontend | HTML, CSS |
+
+💻 [Code](https://github.com/deeprajput-codr/mediflow-ai)
+
+<br/>
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Skills](https://skillicons.dev/icons?i=js,java,py,html,css)
+
+<br/>
+
+## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=deeprajput-codr&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deeprajput-codr&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=deeprajput-codr&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" />
+
 </div>
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=deeprajput-codr&theme=shadow_green&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=deeprajput-codr&limit=5&theme=shadow_red&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=deeprajput-codr&icon=2&color=13)](https://visitcount.itsvg.in)
-<div>
-<h2 align="center">View counter 👀</h2>
 <div align="center">
-<img src="https://moe-counter.glitch.me/get/@deeprajput-codr ?theme=gelbooru" />
-  </div>
-<br>
+<img src="https://github-profile-trophy.vercel.app/?username=deeprajput-codr&theme=nord&no-frame=true&no-bg=true&margin-w=10" />
+</div>
 
+## 📈 Contribution Activity
 
-<br>
-<div>
-<h2 align="center">Thank you for reading 🙋🏻‍♂️</h2>
-<div>
-<!-- <img src="https://i.imgur.com/YxM2GOv.jpeg" align="center" /> -->
-  </div>
-<br> 
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=deeprajput-codr&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff" />
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepanshu-rajput-2413c/)
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer&animation=twinkling" width="100%"/>
