@@ -19,16 +19,19 @@
 
 ## 🧑‍💻 Who I Am
 
-```typescript
-const deepanshuRajput = {
-  title: "Full Stack Developer | CS Student",
-  stack: ["JavaScript", "Java", "Python", "HTML", "CSS"],
-  launchedProjects: ["crimenet-ai", "mediflow-ai"],
-  certifications: [],
-  status: "Learning, building, and shipping projects",
-  openTo: "Full Stack Developer roles / Internships / Collaborations",
-};
+```csharp
+My Profile
+-------------------------------
+Name: Deepanshu-codr
+WhoamI: College Student .
+Gender: Male.
+Location: India.
+Hobbies: Gaming.
+Languages: JavaScript, Css, Html, Python.
+Learning: Computer Science.
+Telegram: @Dreep13.
 ```
+<br>
 
 <br/>
 
