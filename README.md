@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Deepanshu%20Rajput&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&height=200&section=header&text=Deepanshu%20Rajput&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;CS+Student;Building+CrimeNet-AI+%26+MediFlow-AI;Turning+Ideas+Into+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=ff0000&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;CS+Student;Building+DSA-VIRTUAL-LAB+%26+MediFlow-AI;Turning+Ideas+Into+Code" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -36,6 +36,25 @@ Telegram: @Dreep13.
 <br/>
 
 ## 🚀 Featured Projects
+### 🔹 DSA-VIRTUAL-LAB
+
+<em>Interactive Data Structures and Algorithms learning lab with visualizations, code experiments, and a backend runner.</em> <sub> (Made by @cinexxdeep)</sub>
+
+<img src="C:\Users\xyz\Downlo4ads\dee-44Photoroom.png" />
+
+| Layer | Technology |
+|---|---|
+| Language | TYPESCRIPT(85.2%) |
+| Language | JAVA(5.7%) |
+| Language | PYTHON(4.3%) |
+| Language | PLpgSQL(4.2%) |
+| Frontend | HTML, CSS, JavaScript |
+| Hosting | Vercel |
+| Backend | RENDER|
+| Database | SUPABASE|
+
+🔗 [Live](https://dsa-virtual-lab-nine.vercel.app/dashboard) &nbsp;•&nbsp; 💻 [Code](https://github.com/deeprajput-codr/crimenet-ai)
+<br/>
 
 ### 🔹 CrimeNet-AI
 
@@ -72,7 +91,7 @@ Telegram: @Dreep13.
 
 **Languages**
 
-![Skills](https://skillicons.dev/icons?i=js,java,py,html,css)
+![Skills](https://skillicons.dev/icons?i=js,java,py,html,css,supabase)
 
 <br/>
 
