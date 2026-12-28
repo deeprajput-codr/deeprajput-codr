@@ -1,108 +1,102 @@
-<h1 align="center">Hi, I'm deep👋</h1>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:34d399&height=180&section=header&text=Deep%20Rajput&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=60&descSize=17" width="100%" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=059669&center=true&vCenter=true&width=650&lines=Building+useful+digital+products;Turning+ideas+into+working+applications;Exploring+AI%2C+ML+%26+intelligent+systems;Learning+something+new+every+day" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://github.com/deeprajput-codr"><img src="https://komarev.com/ghpvc/?username=deeprajput-codr&style=flat-square&color=059669&label=PROFILE+VIEWS" alt="Profile views" /></a>
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-059669?style=flat-square" alt="Web development" />
+  <img src="https://img.shields.io/badge/Currently%20Exploring-AI%20%26%20ML-374151?style=flat-square" alt="AI and ML" />
+</p>
+
+</div>
+
+---
+
+## About
+
+I'm **Deep**, a B.Tech student and developer who enjoys building practical web applications, interactive learning tools and data-driven products.
+
+- Building responsive web applications with attention to usability and clean interfaces.
+- Exploring backend development, databases and application architecture.
+- Learning Artificial Intelligence, Machine Learning and intelligent systems.
+- Interested in turning real-world problems into useful software.
+- Based in India.
+
+## Tech I Work With
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,react,nextjs,tailwind,nodejs,express,fastapi,supabase,mongodb,git,github,vscode,figma,vercel&perline=9" alt="Technology stack" />
+</p>
+
+## Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>DSA Virtual Lab</h3>
+      <p>An interactive environment for learning Data Structures and Algorithms through visual experiments and simulations.</p>
+      <p><strong>Focus:</strong> Interactive learning, experiment catalog and authentication.</p>
+      <a href="https://github.com/deeprajput-codr/dsa-virtual-lab">Repository</a> ·
+      <a href="https://dsa-virtual-lab-nine.vercel.app/login">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>CrimeNet AI</h3>
+      <p>An intelligence and network-analysis platform featuring connected-entity graphs, search and investigation workflows.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, React Flow.</p>
+      <a href="https://github.com/deeprajput-codr/crimenet-ai">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>MediFlow AI</h3>
+      <p>A project exploring hospital load balancing and smarter patient queue management.</p>
+      <a href="https://github.com/deeprajput-codr/mediflow-ai">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Zuno AI</h3>
+      <p>An AI-assisted study platform concept for turning learning material into summaries, notes and practice resources.</p>
+      <a href="https://github.com/deeprajput-codr/zuno-ai">Repository</a> ·
+      <a href="https://zuno-ai-deep.vercel.app/">Live website</a>
+    </td>
+  </tr>
+</table>
+
+## Currently Building & Learning
+
+- **Vypar360** — Retail sales and supplier-buyer management with sales forecasting.
+- **Sales Prediction Model** — Forecasting revenue, product performance and sales trends using machine learning.
+- **AI Engineering** — Building foundations in ML, LLMs and intelligent applications.
+
+## GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deeprajput-codr&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=059669&icon_color=059669" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deeprajput-codr&layout=compact&hide_border=true&theme=transparent&title_color=059669" alt="Most used languages" />
+  <br/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=deeprajput-codr&hide_border=true&theme=transparent&ring=059669&fire=059669&currStreakLabel=059669" alt="GitHub contribution streak" />
+</div>
+
+## Contribution Snake
+
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-    <img alt="Animated header with a pixel-art portrait, my name, and my role and location" src="profile/cards/header-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deeprajput-codr/deeprajput-codr/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deeprajput-codr/deeprajput-codr/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/deeprajput-codr/deeprajput-codr/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</p>
+</div>
+
+## Find Me
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-    <img alt="Git log showing what I'm building now, what I'm learning, what I shipped, and when I started" src="profile/cards/about-light.svg" width="100%">
-  </picture>
+  <a href="https://github.com/deeprajput-codr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
-    <img alt="Tech stack tiles with logos and names of the tools I use" src="profile/cards/stack-light.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-    <img alt="GitHub stats for commits, pull requests, issues, stars and repositories" src="profile/cards/stats-light.svg" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-    <img alt="Languages across my public repositories, one square per percent" src="profile/cards/languages-light.svg" width="49%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-    <img alt="Contribution graph for the past year with my longest streak highlighted" src="profile/cards/streak-light.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
-    <img alt="Projects" src="profile/cards/projects-heading-light.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="[PROJECT_1_URL]">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
-      <img alt="Project: [REPO_NAME_1], [ONE-LINE DESCRIPTION]" src="profile/cards/project-1-light.svg" width="49%">
-    </picture>
-  </a>
-  <a href="[PROJECT_2_URL]">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
-      <img alt="Project: [REPO_NAME_2], [ONE-LINE DESCRIPTION]" src="profile/cards/project-2-light.svg" width="49%">
-    </picture>
-  </a>
-  <a href="[PROJECT_3_URL]">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
-      <img alt="Project: [REPO_NAME_3], [ONE-LINE DESCRIPTION]" src="profile/cards/project-3-light.svg" width="49%">
-    </picture>
-  </a>
-  <a href="[PROJECT_4_URL]">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-      <img alt="Project: [REPO_NAME_4], [ONE-LINE DESCRIPTION]" src="profile/cards/project-4-light.svg" width="49%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="[INSTAGRAM_URL]">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg">
-      <img alt="Instagram" src="profile/cards/link-instagram-light.svg" width="23%">
-    </picture>
-  </a>
-  <a href="https://github.com/deeprajput-codr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg">
-      <img alt="GitHub" src="profile/cards/link-github-light.svg" width="23%">
-    </picture>
-  </a>
-  <a href="[LINKEDIN_URL]">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg">
-      <img alt="LinkedIn" src="profile/cards/link-linkedin-light.svg" width="23%">
-    </picture>
-  </a>
-  <a href="mailto:[EMAIL]">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg">
-      <img alt="Email" src="profile/cards/link-email-light.svg" width="23%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
-    <img alt="Terminal footer: git push origin main, then Everything up-to-date" src="profile/cards/footer-light.svg" width="100%">
-  </picture>
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:34d399,50:059669,100:064e3b&height=100&section=footer" width="100%" />
+  <sub>Building, learning and improving — one project at a time.</sub>
+</div>
