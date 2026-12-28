@@ -26,11 +26,27 @@ I'm **Deep**, a B.Tech student and developer who enjoys building practical web a
 - Interested in turning real-world problems into useful software.
 - Based in India.
 
-## Tech I Work With
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,react,nextjs,tailwind,nodejs,express,fastapi,supabase,mongodb,git,github,vscode,figma,vercel&perline=9" alt="Technology stack" />
+## ⚡ Tech Stack
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,java,js,python" />
 </p>
+
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tailwind,nextjs,react" />
+</p>
+
+### ⚙️ Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase" />
+</p>
+
 
 ## Selected Projects
 
@@ -44,10 +60,10 @@ I'm **Deep**, a B.Tech student and developer who enjoys building practical web a
       <a href="https://dsa-virtual-lab-nine.vercel.app/login">Live demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>CrimeNet AI</h3>
-      <p>An intelligence and network-analysis platform featuring connected-entity graphs, search and investigation workflows.</p>
-      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, React Flow.</p>
-      <a href="https://github.com/deeprajput-codr/crimenet-ai">Repository</a>
+      <h3>Zuno AI</h3>
+      <p>An AI-assisted study platform concept for turning learning material into summaries, notes and practice resources.</p>
+      <a href="https://github.com/deeprajput-codr/zuno-ai">Repository</a> ·
+      <a href="https://zuno-ai-deep.vercel.app/">Live website</a>
     </td>
   </tr>
   <tr>
@@ -57,10 +73,10 @@ I'm **Deep**, a B.Tech student and developer who enjoys building practical web a
       <a href="https://github.com/deeprajput-codr/mediflow-ai">Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Zuno AI</h3>
-      <p>An AI-assisted study platform concept for turning learning material into summaries, notes and practice resources.</p>
-      <a href="https://github.com/deeprajput-codr/zuno-ai">Repository</a> ·
-      <a href="https://zuno-ai-deep.vercel.app/">Live website</a>
+      <h3>CrimeNet AI</h3>
+      <p>An intelligence and network-analysis platform featuring connected-entity graphs, search and investigation workflows.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, React Flow.</p>
+      <a href="https://github.com/deeprajput-codr/crimenet-ai">Repository</a>
     </td>
   </tr>
 </table>
